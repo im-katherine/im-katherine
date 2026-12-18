@@ -75,7 +75,7 @@ project does.
 
 ## Currently
 Building Maat (continuous ADC acquisition, on-device DSP, power-loss-safe
-logging) and testing Toth.
+logging) and testing Thot.
 
 ## Outside the terminal
 Indie games, puzzles and reading.
