@@ -54,7 +54,7 @@ that I designed and soldered (through-hole).
 Autonomous robot on Linux with C++ and OpenCV: it reads numbers on plates and
 uses them to navigate a real test course.
 
-### 🐈 [Bastet](https://github.com/im-katherine/bastet-personal-assistant) *(in progress)*
+### 🐈 [Bastet](https://github.com/im-katherine/bastet-personal-assistant) *(paused)*
 Modular desk assistant. First module: ESP32 + I2C OLED controlling Spotify
 through its Web API (HTTPS, OAuth2) with a non-blocking architecture (no
 `delay()`). Next: a Python backend for Google Calendar and voice.
